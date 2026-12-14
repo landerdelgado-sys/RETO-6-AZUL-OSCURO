@@ -1,0 +1,19 @@
+# Datos (originales y generados) y modelos: no se suben (requisito del reto)
+*.csv
+*.zip
+data/
+models/
+
+# Apuntes personales y entornos virtuales
+BDATA_2/
+RETO6/
+.venv/
+venv/
+
+# Secretos
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
